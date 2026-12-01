@@ -1,17 +1,10 @@
 {
-  "name": "SGE 0491 · Plantilla del alumnado (Odoo 19)",
+  "name": "SGE 0491 Odoo 19",
   "image": "mcr.microsoft.com/devcontainers/python:3.12",
   "features": {
     "ghcr.io/devcontainers/features/docker-in-docker:2": {}
   },
-  "hostRequirements": { "cpus": 2, "memory": "8gb" },
   "forwardPorts": [8069],
-  "portsAttributes": {
-    "8069": { "label": "Odoo 19", "onAutoForward": "notify" }
-  },
   "postCreateCommand": "bash scripts/preparar.sh",
-  "postStartCommand": "docker compose up -d",
-  "customizations": {
-    "vscode": { "extensions": ["ms-python.python", "redhat.vscode-xml"] }
-  }
+  "postStartCommand": "docker compose up -d"
 }
